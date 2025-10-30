@@ -1,0 +1,21 @@
+# Data files - These may contain student information
+*.csv
+*.xlsx
+
+# Generated files - These will contain student information
+*.xml
+*.md
+
+# Cloned repositories from the git-contribution-analyzer
+repo_*
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE configuration
+.idea/
+.vscode/
